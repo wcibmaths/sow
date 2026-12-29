@@ -1,6 +1,6 @@
 (function(){
   'use strict';
-  const URL='https://wcibmaths.github.io/teacher-hub/data/wcib_academic_key_dates_2026_27.csv';
+  const URL='./data/wcib_academic_key_dates_2026_27.csv';
   const ZONE='Asia/Bangkok';
   function esc(value){return String(value||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
   function parseCsv(text){
